@@ -773,19 +773,19 @@
       </div>
     </div>
 
-    <div class="call">전화 주문 · 견적 문의<br><a href="tel:01034204255">010-3420-4255</a></div>
+    <div class="call">전화 주문 · 견적 문의<br><a href="tel:01027277078">010-2727-7078</a></div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <b>화이트킹 펄라이트 1400</b><br>
-    제조·판매 KTS테크 · 문의 010-3420-4255
+    제조·판매 KTS테크 · 문의 010-2727-7078
   </div>
 </footer>
 
 <div class="floating" id="floating">
-  <a class="btn tel" href="tel:01034204255">전화 문의</a>
+  <a class="btn tel" href="tel:01027277078">전화 문의</a>
   <a class="btn" href="#order">견적 받기</a>
 </div>
 
@@ -941,7 +941,7 @@ form.addEventListener("submit",async e=>{
   if(!/^0\d{1,2}-?\d{3,4}-?\d{4}$/.test(tel))return fail("연락처를 정확히 입력해 주세요. (예: 010-1234-5678)",phone);
   if(!addr1.value.trim())return fail("배송 주소를 입력해 주세요.",addr1.readOnly?document.getElementById("findAddr"):addr1);
   if(!document.getElementById("agree").checked)return fail("개인정보 수집·이용에 동의해 주세요.");
-  if(!ORDER_ENDPOINT)return fail("주문 접수 준비 중입니다. 전화(010-3420-4255)로 주문해 주세요.");
+  if(!ORDER_ENDPOINT)return fail("주문 접수 준비 중입니다. 전화(010-2727-7078)로 주문해 주세요.");
   btn.disabled=true;btn.textContent="접수 중...";
   const body=new URLSearchParams({qty:q,name,phone:tel,zip:zip.value.trim(),addr1:addr1.value.trim(),addr2:addr2.value.trim(),
     unload:form.unload.value,memo:(document.getElementById("zeroRate").checked?"[영세율 희망] ":"")+form.memo.value.trim(),website:form.website.value,agree:"Y",page:location.href});
